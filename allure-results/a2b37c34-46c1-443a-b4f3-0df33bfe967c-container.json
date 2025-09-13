@@ -1,0 +1,1 @@
+{"uuid": "679063c8-ef33-440b-ad0c-a4866dca9036", "children": ["27871df3-d39b-4310-9fed-2dd4eca2a6de"], "befores": [{"name": "new_user", "status": "passed", "steps": [{"name": "Создаем ноговго пользователя", "status": "passed", "start": 1757800879569, "stop": 1757800879707}], "start": 1757800879569, "stop": 1757800879707}], "start": 1757800879569, "stop": 1757800880167}
